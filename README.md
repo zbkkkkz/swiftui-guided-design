@@ -2,11 +2,22 @@
   <img src="assets/cover.png" alt="swiftui-guided-design: propose, approve, build, prove" width="100%" />
 </p>
 
+<p align="center">
+  <a href="https://github.com/zbkkkkz/swiftui-guided-design/stargazers"><img src="https://img.shields.io/github/stars/zbkkkkz/swiftui-guided-design?style=flat" alt="GitHub stars" /></a>
+  <a href="https://github.com/zbkkkkz/swiftui-guided-design/releases/latest"><img src="https://img.shields.io/github/v/release/zbkkkkz/swiftui-guided-design?style=flat" alt="Latest release" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/zbkkkkz/swiftui-guided-design?style=flat" alt="MIT license" /></a>
+  <a href="https://agentskills.io"><img src="https://img.shields.io/badge/Agent%20Skills-compatible-2e5c42?style=flat" alt="Agent Skills format" /></a>
+</p>
+
 # swiftui-guided-design
 
-**An agent skill that makes AI coding agents design SwiftUI the way a good designer works with a client. They propose first, build only what you approve, and leave finished screens alone.**
+**AI can design. You stay in control.**
 
-Works with **Claude Code** and **Codex**, and in any agent that reads the [Agent Skills](https://agentskills.io) format. MIT licensed.
+An agent skill for SwiftUI work in Claude Code and Codex. Your agent shows rendered design options before it writes view code. It builds only what you approve, leaves finished screens alone, and proves the result on real simulator renders.
+
+<p align="center">
+  <img src="assets/demo.gif" alt="Propose three rendered options, approve option C, build exactly C, check frozen screens pixel by pixel" width="760" />
+</p>
 
 ```bash
 # Claude Code
