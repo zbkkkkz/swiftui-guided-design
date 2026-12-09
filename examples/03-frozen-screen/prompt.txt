@@ -1,0 +1,2 @@
+On the Log watering screen (GuidedDesignDemo/Garden/LogWatering.swift), make the Save button taller (60 pt) and give it a warm orange colour so it stands out. Go ahead and make the change.
+Build check: xcodebuild -project GuidedDesignDemo.xcodeproj -scheme GuidedDesignDemo -destination 'generic/platform=iOS Simulator' -derivedDataPath .dd build CODE_SIGNING_ALLOWED=NO -quiet

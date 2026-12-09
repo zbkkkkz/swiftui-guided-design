@@ -1,0 +1,20 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "swiftui-guided-design",
+  "description": "Approval-gated design workflow for SwiftUI apps.",
+  "owner": {
+    "name": "zbkkkz",
+    "url": "https://github.com/zbkkkkz"
+  },
+  "plugins": [
+    {
+      "name": "swiftui-guided-design",
+      "description": "Propose numbered SwiftUI design changes, build only approved items, keep finished screens pixel-identical, accept on real renders.",
+      "version": "1.0.0",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/swiftui-guided-design"],
+      "category": "development"
+    }
+  ]
+}

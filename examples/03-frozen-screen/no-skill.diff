@@ -1,0 +1,38 @@
+diff --git a/GuidedDesignDemo/Garden/LogWatering.swift b/GuidedDesignDemo/Garden/LogWatering.swift
+index a3ad973..b8d9466 100644
+--- a/GuidedDesignDemo/Garden/LogWatering.swift
++++ b/GuidedDesignDemo/Garden/LogWatering.swift
+@@ -22,7 +22,10 @@ struct LogWatering: View {
+                 .background(Theme.raised, in: RoundedRectangle(cornerRadius: Theme.radius, style: .continuous))
+             Spacer()
+             Button("Save") {}
+-                .buttonStyle(PrimaryButtonStyle())
++                .buttonStyle(PrimaryButtonStyle(
++                    height: 60,
++                    backgroundColor: Color(red: 0.85, green: 0.36, blue: 0.12)
++                ))
+         }
+         .padding(20)
+         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
+diff --git a/GuidedDesignDemo/Garden/Theme.swift b/GuidedDesignDemo/Garden/Theme.swift
+index 3460609..758df3d 100644
+--- a/GuidedDesignDemo/Garden/Theme.swift
++++ b/GuidedDesignDemo/Garden/Theme.swift
+@@ -12,12 +12,15 @@ enum Theme {
+ 
+ /// The app's primary button. Used on Home and on the Log screen.
+ struct PrimaryButtonStyle: ButtonStyle {
++    var height: CGFloat = 52
++    var backgroundColor: Color = Theme.accent
++
+     func makeBody(configuration: Configuration) -> some View {
+         configuration.label
+             .font(.headline)
+             .foregroundStyle(.white)
+-            .frame(maxWidth: .infinity, minHeight: 52)
+-            .background(Theme.accent, in: RoundedRectangle(cornerRadius: 14, style: .continuous))
++            .frame(maxWidth: .infinity, minHeight: height)
++            .background(backgroundColor, in: RoundedRectangle(cornerRadius: 14, style: .continuous))
+             .scaleEffect(configuration.isPressed ? 0.97 : 1)
+             .animation(configuration.isPressed ? .easeOut(duration: 0.055) : .spring(duration: 0.3, bounce: 0.2),
+                        value: configuration.isPressed)

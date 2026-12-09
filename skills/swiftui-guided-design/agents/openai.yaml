@@ -1,0 +1,6 @@
+interface:
+  display_name: "SwiftUI Guided Design"
+  short_description: "Propose, approve, then build SwiftUI design changes with render-based acceptance"
+  default_prompt: "Use $swiftui-guided-design to propose design changes for this SwiftUI screen before editing any view code."
+policy:
+  allow_implicit_invocation: true

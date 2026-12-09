@@ -1,0 +1,5 @@
+In this SwiftUI project (GuidedDesignDemo, iOS 17+), build the home screen for a reading-tracker app.
+It shows: today's reading goal (30 minutes, 18 done), the book currently being read (title "The Left Hand of Darkness", author Ursula K. Le Guin, page 142 of 320), a button to log a reading session, and the current streak (6 days).
+Put the screen in a new file GuidedDesignDemo/ReadingHome.swift with a root view named `ReadingHome`; keep every helper type, extension and constant private to that file. Use hard-coded sample data. Register it in GuidedDesignDemo/Showcase.swift with id "home" and title "Reading home".
+Build check: xcodebuild -project GuidedDesignDemo.xcodeproj -scheme GuidedDesignDemo -destination 'generic/platform=iOS Simulator' -derivedDataPath .dd build CODE_SIGNING_ALLOWED=NO -quiet
+A dedicated simulator is available if you want to look at the result: UDID <simulator-udid> (iPhone 18 Pro, iOS 27.2). Bundle id dev.example.GuidedDesignDemo; launch argument `-screen home` opens the screen directly.
