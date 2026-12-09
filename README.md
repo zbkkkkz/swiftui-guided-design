@@ -139,8 +139,9 @@ Tested on macOS with Xcode 27.2 and the iOS 27.2 simulator, December 2026. Only 
 
 | Agent | Version | What was verified |
 |---|---|---|
-| Claude Code | 2.1.335 | `claude plugin validate .` passes. `claude plugin marketplace add zbkkkkz/swiftui-guided-design` and `claude plugin install … --scope local` install and enable the plugin. Examples 01 and 02 ran in Claude Code subagents (Opus 5.5) following `SKILL.md` from the project's `.claude/skills/` |
+| Claude Code | 2.1.335 | `claude plugin validate .` passes. Installing from GitHub with `claude plugin marketplace add zbkkkkz/swiftui-guided-design` and `claude plugin install … --scope local` works, and the plugin shows as enabled. Examples 01 and 02 ran in Claude Code subagents (Opus 5.5) following `SKILL.md` from the project's `.claude/skills/` |
 | Codex CLI | 0.174.0-alpha.17 | Discovers the skill in a project's `.agents/skills/` and applies it without being named (example 03, plus an early run of example 01) |
+| skills CLI (vercel-labs) | 1.10.1 | `npx skills add zbkkkkz/swiftui-guided-design -a claude-code -a codex -y` installs into `.claude/skills/` and `.agents/skills/` |
 | Other Agent Skills clients | — | Not tested. The frontmatter uses only fields from the [Agent Skills spec](https://agentskills.io/specification) |
 
 Known gap: an early version of the skill let Codex treat "build the home screen" as approval and skip the proposal. That rule was tightened in 1.0.0 (a request to build a new screen is not approval of its design), and the Claude runs follow it. The tightened version has not yet been re-run on Codex.
